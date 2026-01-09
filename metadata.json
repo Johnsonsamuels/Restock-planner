@@ -1,0 +1,5 @@
+{
+  "name": "Shopify AI Restock Planner",
+  "description": "An inventory planning assistant that interprets deterministic stock data into clear, actionable restock reports using Gemini AI.",
+  "requestFramePermissions": []
+}
